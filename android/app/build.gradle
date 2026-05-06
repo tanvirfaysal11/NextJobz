@@ -82,7 +82,7 @@ android {
         applicationId "com.nextjobz"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
+        versionCode 17
         versionName "1.0"
     }
     signingConfigs {
